@@ -127,5 +127,8 @@ errX,errY,found,size
 - Add camera-stream status and controller connection diagnostics.
 - Add demonstration videos and wiring photographs in a `media/` directory.
 
+## Project relevance
+This project is suitable as an interdisciplinary learning and demonstration project for **Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), and Robotics**. It brings together embedded controllers, serial communication, motor drivers, sensors/camera interfacing, control systems, power and wiring practices, and robotics programming.
+
 ## Author
-Built as an embedded systems and IoT robotics project. Add preferred contact details and demonstration links here.
+**Narasimha Swamy**
